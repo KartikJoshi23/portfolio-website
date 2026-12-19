@@ -50,12 +50,18 @@ function RingHeadshot({ size }: { size: number }) {
                 style={{ boxShadow: '0 0 50px rgba(124, 58, 237, 0.22)' }}
             >
                 {/* Pre-cropped square (head and shoulders, centred), so it
-                    needs no positioning or zoom to sit in the ring. */}
+                    needs no positioning or zoom to sit in the ring. The
+                    source is a lossless native-resolution master; it is
+                    encoded once, here, at 95 (see next.config.ts). */}
                 <Image
                     src="/headshot-hero.webp"
                     alt="Kartik Joshi"
                     width={size}
                     height={size}
+                    quality={95}
+                    // With `sizes`, the srcset covers every width, so a 3x phone
+                    // gets enough pixels instead of capping at the 2x file.
+                    sizes={`${size}px`}
                     priority
                     className="h-full w-full object-cover"
                 />
