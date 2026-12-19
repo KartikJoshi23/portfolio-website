@@ -34,7 +34,6 @@ export interface Project {
     title: string
     subtitle: string
     year: string
-    status: 'completed' | 'in-progress'
     category: string        // e.g. 'AI/ML' | 'Web3' | 'Reinforcement Learning'
     featured: boolean
     oneLiner: string

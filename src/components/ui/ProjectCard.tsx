@@ -12,7 +12,6 @@ import { motion } from 'framer-motion'
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 import type { Project } from '@/types'
-import StatusBadge from '@/components/ui/StatusBadge'
 import GenerativeCover from '@/components/ui/GenerativeCover'
 import { EASE_OUT } from '@/lib/constants'
 
@@ -74,7 +73,6 @@ export default function ProjectCard({
                 {/* Body */}
                 <div className={`relative z-10 flex flex-1 flex-col ${isShowcase ? 'p-6 md:p-7' : 'p-5'}`}>
                     <div className="flex items-center gap-3">
-                        <StatusBadge status={project.status} />
                         <span className="font-mono text-[11px] uppercase tracking-wider text-silver/70">
                             {project.category}
                         </span>

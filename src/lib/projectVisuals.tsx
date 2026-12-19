@@ -15,6 +15,9 @@ import {
     Boxes,
     Cpu,
     Sun,
+    Snowflake,
+    Bot,
+    ShoppingBasket,
     type LucideIcon,
 } from 'lucide-react'
 
@@ -37,6 +40,7 @@ const categoryVisuals: Record<string, ProjectVisual> = {
     'Graph ML': { Icon: Network, from: '#7C3AED', to: '#06B6D4', accent: '#7C3AED' },
     'Full-Stack': { Icon: Boxes, from: '#7C3AED', to: '#10B981', accent: '#7C3AED' },
     Research: { Icon: BarChart3, from: '#06B6D4', to: '#10B981', accent: '#06B6D4' },
+    'Agentic AI': { Icon: Bot, from: '#10B981', to: '#7C3AED', accent: '#10B981' },
 }
 
 /** Per-slug icon overrides when a project deserves a specific symbol. */
@@ -46,6 +50,9 @@ const slugIcons: Record<string, LucideIcon> = {
     'smart-contract-scanner': Shield,
     'smart-city-traffic': TrafficCone,
     rimal: Sun,
+    frostline: Snowflake,
+    tessera: Bot,
+    'fresh-control-tower': ShoppingBasket,
 }
 
 const fallback: ProjectVisual = {

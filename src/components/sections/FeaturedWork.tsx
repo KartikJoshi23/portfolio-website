@@ -82,15 +82,14 @@ function ProjectPanel({ project }: { project: Project }) {
                     <div className="relative z-10 flex min-w-0 flex-col">
                         <p className="hud-label truncate">
                             [ {project.number} ] · {project.category} · {project.year}
-                            {project.status === 'in-progress' && (
-                                <span className="ml-2 text-emerald">● in progress</span>
-                            )}
                         </p>
 
                         <h3 className="mt-3 font-sora font-semibold text-cool-white text-2xl sm:text-3xl lg:text-[1.9rem] leading-[1.15] lg:min-h-[2.35em] line-clamp-2">
                             {project.title}
                         </h3>
-                        <p className="mt-1.5 font-inter text-silver/90 text-sm line-clamp-1">
+                        {/* Two lines, reserved on desktop like the title and one-liner: a
+                            one-line clamp cut every subtitle short on phones and at 1024. */}
+                        <p className="mt-1.5 font-inter text-silver/90 text-sm line-clamp-2 lg:min-h-10">
                             {project.subtitle}
                         </p>
 

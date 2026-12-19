@@ -3,6 +3,9 @@
  * Each project gets a themed Canvas-2D composition driven by
  * its actual domain:
  *   collusion-graph    → community graph with a flagged cartel cluster
+ *   frostline          → hex grid sweep (the scanner's composition)
+ *   tessera            → node grid with pulses (the traffic composition)
+ *   fresh-control-tower→ line over drifting bars (the algoviz composition)
  *   algoviz            → streaming price line + candlesticks
  *   smart-contract-…   → hex grid security sweep
  *   smart-city-traffic → intersection grid with signal pulses
@@ -19,6 +22,9 @@ type Theme = 'stream' | 'hexscan' | 'grid' | 'landmarks' | 'graph'
 
 const SLUG_THEME: Record<string, Theme> = {
     'collusion-graph': 'graph',
+    frostline: 'hexscan',
+    tessera: 'grid',
+    'fresh-control-tower': 'stream',
     algoviz: 'stream',
     'smart-contract-scanner': 'hexscan',
     'smart-city-traffic': 'grid',
@@ -29,6 +35,7 @@ const CATEGORY_THEME: Record<string, Theme> = {
     'AI/ML': 'stream',
     Web3: 'hexscan',
     'Reinforcement Learning': 'grid',
+    'Agentic AI': 'grid',
 }
 
 /* --- MediaPipe-style hand landmarks (normalized 0..1) --- */

@@ -20,7 +20,6 @@ import Footer from '@/components/layout/Footer'
 import AuroraBackground from '@/components/ui/AuroraBackground'
 import GenerativeCover from '@/components/ui/GenerativeCover'
 import CaseStudyKeys from '@/components/ui/CaseStudyKeys'
-import StatusBadge from '@/components/ui/StatusBadge'
 import { projects, getProjectBySlug } from '@/data/projects'
 import { META } from '@/lib/constants'
 
@@ -96,7 +95,6 @@ export default async function ProjectDetailPage({
                             <span className="font-mono text-xs text-silver/50">
                                 {project.year}
                             </span>
-                            <StatusBadge status={project.status} />
                         </div>
 
                         <h1 className="mt-4 font-sora text-4xl font-bold leading-tight text-cool-white md:text-6xl">
