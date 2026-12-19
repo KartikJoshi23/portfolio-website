@@ -49,18 +49,15 @@ function RingHeadshot({ size }: { size: number }) {
                 className="relative z-10 h-full w-full rounded-full overflow-hidden border-2 border-obsidian"
                 style={{ boxShadow: '0 0 50px rgba(124, 58, 237, 0.22)' }}
             >
+                {/* Pre-cropped square (head and shoulders, centred), so it
+                    needs no positioning or zoom to sit in the ring. */}
                 <Image
-                    src="/headshot-hero.png"
+                    src="/headshot-hero.webp"
                     alt="Kartik Joshi"
                     width={size}
                     height={size}
                     priority
-                    className="object-cover"
-                    style={{
-                        objectPosition: 'center 15%',
-                        transform: 'scale(1.15)',
-                        transformOrigin: 'center 15%',
-                    }}
+                    className="h-full w-full object-cover"
                 />
             </div>
         </div>
